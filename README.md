@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ruchi</h1>
-<h3 align="center">Associate in Tata Consultancy Services| Aspiring Developer</h3>
+<h3 align="center">Associate in Tata Consultancy Services|Gen AI Engineer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ruchi-git29&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
@@ -9,8 +9,8 @@
 
 ## 🚀 About Me
 
-- 🎓 Bachelor's of Science Graduate
-- 💻 Working as Associate- Operations associate at Tata Consultancy Services, Nagpur
+- 🎓 Bachelor's of Computer Science Graduate
+- 💻 Working as Associate- Operations at Tata Consultancy Services, Nagpur
 - 🔧 Interested in Artificial Intelligence specifically Generative AI and Agentic AI
 ---
 
